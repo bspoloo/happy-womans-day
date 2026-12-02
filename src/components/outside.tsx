@@ -9,13 +9,10 @@ export default function Outside({ isOpen, setIsOpen }: CardType) {
             <p id="outside-title">
                 Wenas como tas, espero haberte alegrado tus madrugadas xd
             </p>
-
             <img id="outside-pic" src={Gato} />
-
             <p>
                 <button  type="button"  onClick={() => setIsOpen(true)}>Aqui presiona xdxd</button>
             </p>
-
         </div>
     </>
 }
